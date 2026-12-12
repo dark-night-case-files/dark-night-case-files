@@ -18,9 +18,10 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://dark-night-case-files.github.io/dark-night-case-files/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>金州殺手：匿埋四十年，點解最後係 DNA 捉到佢？</title>
-      <description>Mandy 同 Alex 由頭講金州殺手，入門聽眾都跟得上，講 DNA 點樣由死局變成破案關鍵</description>
-      <itunes:summary>Mandy 同 Alex 由頭講金州殺手，入門聽眾都跟得上，講 DNA 點樣由死局變成破案關鍵</itunes:summary>
+      <title>第 1 集：金州殺手：匿埋四十年，點解最後係 DNA 捉到佢？</title>
+      <description>Mandy 同 Alex 帶你由入門開始，逐單拆解真實罪案，講證據同破案關鍵，唔血腥都聽得明。&#10;&#10;第 1 集：Mandy 同 Alex 由頭講金州殺手，入門聽眾都跟得上，講 DNA 點樣由死局變成破案關鍵</description>
+      <itunes:summary>Mandy 同 Alex 帶你由入門開始，逐單拆解真實罪案，講證據同破案關鍵，唔血腥都聽得明。&#10;&#10;第 1 集：Mandy 同 Alex 由頭講金州殺手，入門聽眾都跟得上，講 DNA 點樣由死局變成破案關鍵</itunes:summary>
+      <itunes:episode>1</itunes:episode>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
       <guid isPermaLink="false">dark-night-case-files-ep1-golden-state-killer</guid>
       <enclosure url="https://dark-night-case-files.github.io/dark-night-case-files/dna-9f9a422b-2026-12-11.mp3" length="3499902" type="audio/mpeg"/>
