@@ -3,11 +3,11 @@
   <channel>
     <title>暗夜罪案檔案</title>
     <link>https://dark-night-case-files.github.io/dark-night-case-files/</link>
-    <description>Muse 同 Alex 帶你由入門開始，逐單拆解真實罪案，講證據同破案關鍵，唔血腥都聽得明。</description>
+    <description>Mandy 同 Alex 帶你由入門開始，逐單拆解真實罪案，講證據同破案關鍵，唔血腥都聽得明。</description>
     <language>zh-HK</language>
     <copyright>Mandy and Alex</copyright>
     <itunes:author>Mandy and Alex</itunes:author>
-    <itunes:summary>Muse 同 Alex 帶你由入門開始，逐單拆解真實罪案，講證據同破案關鍵，唔血腥都聽得明。</itunes:summary>
+    <itunes:summary>Mandy 同 Alex 帶你由入門開始，逐單拆解真實罪案，講證據同破案關鍵，唔血腥都聽得明。</itunes:summary>
     <itunes:owner>
       <itunes:name>Mandy and Alex</itunes:name>
       <itunes:email>fei420@muse.ai</itunes:email>
@@ -19,8 +19,8 @@
     <atom:link href="https://dark-night-case-files.github.io/dark-night-case-files/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>金州殺手：匿埋四十年，點解最後係 DNA 捉到佢？</title>
-      <description>Muse 同 Alex 由頭講金州殺手，入門聽眾都跟得上，講 DNA 點樣由死局變成破案關鍵</description>
-      <itunes:summary>Muse 同 Alex 由頭講金州殺手，入門聽眾都跟得上，講 DNA 點樣由死局變成破案關鍵</itunes:summary>
+      <description>Mandy 同 Alex 由頭講金州殺手，入門聽眾都跟得上，講 DNA 點樣由死局變成破案關鍵</description>
+      <itunes:summary>Mandy 同 Alex 由頭講金州殺手，入門聽眾都跟得上，講 DNA 點樣由死局變成破案關鍵</itunes:summary>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
       <guid isPermaLink="false">dark-night-case-files-ep1-golden-state-killer</guid>
       <enclosure url="https://dark-night-case-files.github.io/dark-night-case-files/dna-9f9a422b-2026-12-11.mp3" length="3499902" type="audio/mpeg"/>
